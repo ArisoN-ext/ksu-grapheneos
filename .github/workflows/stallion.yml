@@ -34,7 +34,7 @@ jobs:
     with:
       device: stallion
       kernel_repo: kernel_pixel_6.1
-      kernel_branch: "17-stallion"
+      kernel_branch: "17-qpr2-stallion"
       lto: ${{ inputs.lto || 'thin' }}
       ksu_ref: ${{ inputs.ksu_ref || 'v3.4.2' }}
       anykernel: ${{ inputs.anykernel || false }}

@@ -11,7 +11,7 @@ on:
         default: kernel_pixel_6.1
       kernel_branch:
         type: string
-        default: "17"
+        default: "17-qpr2"
       device_names:
         type: string
         default: ""
