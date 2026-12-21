@@ -34,6 +34,7 @@ jobs:
     with:
       device: rango
       kernel_repo: kernel_pixel_6.6
+      kernel_branch: "17"
       lto: ${{ inputs.lto || 'thin' }}
       ksu_ref: ${{ inputs.ksu_ref || 'v3.4.2' }}
       anykernel: ${{ inputs.anykernel || false }}

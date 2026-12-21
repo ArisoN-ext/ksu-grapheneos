@@ -64,8 +64,8 @@ jobs:
           for dev in "${selected[@]}"; do
             case "$dev" in
               rango|muzel) repo="kernel_pixel_6.6"; branch="17" ;;
-              stallion) repo="kernel_pixel_6.1"; branch="17-stallion" ;;
-              *) repo="kernel_pixel_6.1"; branch="17" ;;
+              stallion) repo="kernel_pixel_6.1"; branch="17-qpr2-stallion" ;;
+              *) repo="kernel_pixel_6.1"; branch="17-qpr2" ;;
             esac
             case "$dev" in
               raviole) names="raviole oriole raven" ;;
